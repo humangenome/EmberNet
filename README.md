@@ -70,7 +70,7 @@ Press **Enter** in game to chat with the party.
 2. Run it. If Windows shows "Windows protected your PC", click More info, then Run anyway. The app updates itself after that.
 3. Open EmberNet, add the server's IP and port with +, pick a character and click Join.
 
-If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again, or turn Smart App Control off in Windows Security under App & browser control.
+If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again.
 
 If the app closes to update and then won't open, download `EmberNetSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/EmberNet/releases/latest) and run it again.
 

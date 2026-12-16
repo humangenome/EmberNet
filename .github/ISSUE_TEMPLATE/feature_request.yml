@@ -1,6 +1,6 @@
 name: Feature request
 description: Suggest a feature for EmberNet
-labels: ["enhancement", "needs-triage"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:

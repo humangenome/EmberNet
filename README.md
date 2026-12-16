@@ -87,7 +87,7 @@ Each release here has the app installer, `EmberNetSetup-<version>.exe`, and the 
 ## FAQ
 
 ### Does it change my game?
-Single-player is unchanged. EmberNet adds `winhttp.dll` and a `BepInEx` folder next to `Emberville.exe`, and Steam keeps updating the game as normal. **Remove from Emberville** in the app's Settings takes them out (the loader stays only if another mod uses it).
+Single-player is unchanged. EmberNet adds `winhttp.dll`, `doorstop_config.ini`, `.doorstop_version` and the `BepInEx` and `EmberNet` folders next to `Emberville.exe`, and Steam keeps updating the game as normal. **Remove from Emberville** in the app's Settings takes them out (the loader stays only if another mod uses it). Do that before you uninstall the app, because uninstalling leaves the game folder as it is.
 
 ### Where is my character saved?
 On your PC, where Emberville keeps it. The server holds the world.

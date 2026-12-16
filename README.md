@@ -68,7 +68,7 @@ Press **Enter** in game to chat with the party.
 ### Players
 1. Install the free Emberville demo from its [Steam page](https://store.steampowered.com/app/2295170/).
 2. Download `EmberNetSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/EmberNet/releases/latest/download/EmberNetSetup-latest.exe).
-3. Run it. If Windows shows "Windows protected your PC", click More info, then Run anyway.
+3. Run it. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
 4. Open EmberNet, add the server's IP and port with +, pick a character and click Join.
 
 To update EmberNet, download `EmberNetSetup-latest.exe` again and run it. Your saved servers and settings are kept.

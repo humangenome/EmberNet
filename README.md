@@ -68,8 +68,10 @@ Press **Enter** in game to chat with the party.
 ### Players
 1. Install the free Emberville demo from its [Steam page](https://store.steampowered.com/app/2295170/).
 2. Download `EmberNetSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/EmberNet/releases/latest/download/EmberNetSetup-latest.exe).
-3. Run it. If Windows shows "Windows protected your PC", click More info, then Run anyway. The app updates itself after that.
+3. Run it. If Windows shows "Windows protected your PC", click More info, then Run anyway.
 4. Open EmberNet, add the server's IP and port with +, pick a character and click Join.
+
+To update EmberNet, download `EmberNetSetup-latest.exe` again and run it. Your saved servers and settings are kept.
 
 If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again.
 
@@ -91,7 +93,7 @@ Single-player is unchanged. EmberNet adds `winhttp.dll` and a `BepInEx` folder n
 On your PC, where Emberville keeps it. The server holds the world.
 
 ### What happens when Emberville updates?
-A game update can stop joins until a new EmberNet release is out. The app updates itself when it starts. Players and the server need the same network version. The app and the server say so when they differ.
+A game update can stop joins until a new EmberNet release is out. Then download `EmberNetSetup-latest.exe` again and run it. Players and the server need the same network version. The app and the server say so when they differ.
 
 ### What if EmberNet closes to update and doesn't open again?
 Download `EmberNetSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/EmberNet/releases/latest) and run it once. Your saved servers and settings are kept. Versions before 0.2.3 couldn't update themselves when the Windows user folder's name had an accented letter, `!` or `%` in it.

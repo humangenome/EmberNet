@@ -63,7 +63,7 @@ Press **Enter** in game to chat with the party.
 ## Install
 
 ### Rent a server
-[SurvivalServers.com](https://www.survivalservers.com/services/game_servers/emberville/?utm_source=github&utm_medium=readme_install&utm_campaign=embernet) runs Emberville servers with EmberNet installed.
+[SurvivalServers.com](https://www.survivalservers.com/services/game_servers/emberville/?utm_source=github&utm_medium=readme_install&utm_campaign=embernet) is adding Emberville servers with EmberNet installed.
 
 ### Players
 1. Install the free Emberville demo from its [Steam page](https://store.steampowered.com/app/2295170/).

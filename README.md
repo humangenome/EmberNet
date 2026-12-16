@@ -95,9 +95,6 @@ On your PC, where Emberville keeps it. The server holds the world.
 ### What happens when Emberville updates?
 A game update can stop joins until a new EmberNet release is out. Then download `EmberNetSetup-latest.exe` again and run it. Players and the server need the same network version. The app and the server say so when they differ.
 
-### What if EmberNet closes to update and doesn't open again?
-Download `EmberNetSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/EmberNet/releases/latest) and run it once. Your saved servers and settings are kept. Versions before 0.2.3 couldn't update themselves when the Windows user folder's name had an accented letter, `!` or `%` in it.
-
 ## Contributing
 
 Bugs: [open an issue](https://github.com/HumanGenome/EmberNet/issues).

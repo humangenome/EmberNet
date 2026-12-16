@@ -98,6 +98,10 @@ A game update can stop joins until a new EmberNet release is out. Then download 
 ### What if EmberNet closes to update and doesn't open again?
 Download `EmberNetSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/EmberNet/releases/latest) and run it once. Your saved servers and settings are kept. Versions before 0.2.3 couldn't update themselves when the Windows user folder's name had an accented letter, `!` or `%` in it.
 
+## Contributing
+
+Bugs: [open an issue](https://github.com/HumanGenome/EmberNet/issues).
+
 ---
 
 EmberNet is a free, unofficial fan-made project. It's not made by or affiliated with Cygnus Cross.

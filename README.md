@@ -66,16 +66,17 @@ Press **Enter** in game to chat with the party.
 [SurvivalServers.com](https://www.survivalservers.com/services/game_servers/emberville/?utm_source=github&utm_medium=readme_install&utm_campaign=embernet) runs Emberville servers with EmberNet installed.
 
 ### Players
-1. Download `EmberNetSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/EmberNet/releases/latest/download/EmberNetSetup-latest.exe).
-2. Run it. If Windows shows "Windows protected your PC", click More info, then Run anyway. The app updates itself after that.
-3. Open EmberNet, add the server's IP and port with +, pick a character and click Join.
+1. Install the free Emberville demo from its [Steam page](https://store.steampowered.com/app/2295170/).
+2. Download `EmberNetSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/EmberNet/releases/latest/download/EmberNetSetup-latest.exe).
+3. Run it. If Windows shows "Windows protected your PC", click More info, then Run anyway. The app updates itself after that.
+4. Open EmberNet, add the server's IP and port with +, pick a character and click Join.
 
 If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again.
 
 If the app closes to update and then won't open, download `EmberNetSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/EmberNet/releases/latest) and run it again.
 
 ### Host your own
-You need a Windows PC and the Emberville game files from your own Steam copy. The setup steps are in [EmberNetServer](https://github.com/HumanGenome/EmberNetServer).
+You need a Windows PC and the free Emberville demo from Steam. The setup steps are in [EmberNetServer](https://github.com/HumanGenome/EmberNetServer).
 
 ## Releases
 

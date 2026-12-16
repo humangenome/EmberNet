@@ -1,6 +1,6 @@
 # Contributing to EmberNet
 
-## Which repo do I file against?
+## Where to report a problem
 
 | You are looking at | File it here |
 |---|---|
@@ -12,13 +12,13 @@
 
 Open an issue using the **Bug report** template. Include:
 
-- EmberNet version (the release tag, e.g. `v0.2.1`) and which download you used
-- Your Emberville build (Steam build ID if you know it)
+- Your EmberNet version, shown at the bottom right of the app
+- Your Emberville version, or the Steam build ID if you know it
 - Steps to reproduce
-- The app log, and the server log if you run the server
-- Whether anyone else can reproduce it on a clean server
+- The app's log (Settings > Open log folder), and the server's log if you run the server (`BepInEx\LogOutput.log` in the server's folder)
+- Whether someone else can reproduce it
 
-If your issue is about a hosted server you rent (the control panel, billing or support), contact your host directly. EmberNet's GitHub issues are for the open-source app, server, and mods themselves.
+If you rent your server and the problem is the control panel, billing or support, contact your host.
 
 ## Feature requests
 
@@ -30,16 +30,8 @@ Do not open a public issue. See [SECURITY.md](.github/SECURITY.md).
 
 ## Pull requests
 
-This project does not accept code pull requests while it is pre-release. Once the first stable tag ships:
-
-- Branch from `main`, named `feat/<short-slug>` or `fix/<short-slug>`
-- One logical change per commit, short subject lines
-- Match the existing code style
-- Justify any new dependency in the pull request description
-- Run the test suite before opening the pull request
-
-Documentation and typo fixes are welcome at any time.
+This repo has EmberNet's README, pictures and release notes, not its source code. Pull requests that fix those are welcome. For a change to the app or the mod, open an issue.
 
 ## Code of conduct
 
-Be civil. Be technical. Do not post game-piracy or anti-cheat-evasion material in issues or pull requests.
+Be civil. Do not post game-piracy or anti-cheat-evasion material in issues or pull requests.

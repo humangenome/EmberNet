@@ -16,7 +16,7 @@ Include:
 - A description of the vulnerability
 - Steps to reproduce
 - Affected component (server / app / mod)
-- EmberNet version (the release tag, e.g. `v0.2.1`)
+- EmberNet version, shown at the bottom right of the app
 - Whether the issue is currently being exploited
 
 Reports are acknowledged within 72 hours and triaged within 7 days.
@@ -25,17 +25,17 @@ Reports are acknowledged within 72 hours and triaged within 7 days.
 
 In scope:
 
-- Remote code execution or unauthenticated takeover of a EmberNet server process
+- Remote code execution or unauthenticated takeover of an EmberNet server process
 - A connected player being able to read or write arbitrary files on the host
-- Authentication or admission bypass that lets an unauthorised client join, impersonate another player, or act as the server
+- Authentication or admission bypass that lets an unauthorized client join, impersonate another player, or act as the server
 - Privilege escalation through a mod EmberNet loads, or through the app's update path
 - Tampering with the app's auto-update channel (unsigned or substituted payloads)
-- Injection through the control channel between the app and the server
+- Injection through a server's answer to the app, or through an `embernet://` link
 
 Out of scope:
 
 - Vulnerabilities in the machine your server runs on: those belong to whoever operates it
-- Vulnerabilities in retail Emberville itself: report those to the game's developer
+- Vulnerabilities in Emberville itself: report those to the game's developer
 - Vulnerabilities in third-party mods running alongside EmberNet
 - Cheating and anti-cheat concerns; EmberNet does not provide anti-cheat
 - Denial of service by simply sending a server more traffic than its link can carry

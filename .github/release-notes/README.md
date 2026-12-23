@@ -17,7 +17,7 @@ One file per release, named after its tag: `v0.1.0.md`. Its text is the release 
 
 ---
 
-Hosting: [SurvivalServers.com](https://www.survivalservers.com/services/game_servers/emberville/?utm_source=github&utm_medium=release_notes&utm_campaign=embernet) runs EmberNet for you.
+[SurvivalServers.com](https://www.survivalservers.com/services/game_servers/emberville/?utm_source=github&utm_medium=release_notes&utm_campaign=embernet) is adding Emberville servers with EmberNet installed.
 ```
 
 Rules, checked by `tools/ci/lint-release-notes.sh`:
